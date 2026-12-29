@@ -1,6 +1,6 @@
 # FocusWrite Homebrew tap
 
-Install [FocusWrite](https://github.com/0xKayvan/FocusWrite), a Markdown writing app for macOS 15 or later. The same build runs on Apple silicon and Intel Macs.
+Install [FocusWrite](https://github.com/0xKayvan/FocusWrite), a note-taking app with Markdown formatting for macOS 15 or later. The same build runs on Apple silicon and Intel Macs.
 
 ```sh
 brew tap 0xKayvan/focuswrite

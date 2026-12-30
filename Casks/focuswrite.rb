@@ -1,6 +1,6 @@
 cask "focuswrite" do
-  version "1.0.4,6"
-  sha256 "311503cfe1e99587482fd854084ccece8aad4201a915a35bd2b4ca0948ff70bb"
+  version "1.0.5,7"
+  sha256 "f1a5e44dfe0c073a1ef2d17bf8013eefe7455213d037e225466c66962a3470a3"
 
   url "https://github.com/0xKayvan/FocusWrite/releases/download/v#{version.csv.first}/FocusWrite-#{version.csv.first}-build-#{version.csv.second}.zip"
   name "FocusWrite"
